@@ -1,5 +1,7 @@
 # Inspect — Industrial Visual Inspection
 
+[![Checks](https://github.com/Fikri645/industrial-visual-inspection/actions/workflows/ci.yml/badge.svg)](https://github.com/Fikri645/industrial-visual-inspection/actions/workflows/ci.yml)
+
 A category-specific quality inspection station: upload a product image, compare
 the original with a fixed-scale anomaly heatmap, and record an operator decision.
 Two real models learn from normal products only: a convolutional autoencoder and
@@ -40,11 +42,12 @@ Upload or sample ────► category-specific detector ──► score + he
 
 ## Run the station
 
-Python 3.11, PyTorch and torchvision. The completed local artifacts are under
-`artifacts/`; images are under `data/`. Both are excluded from Git.
+Python 3.11, PyTorch and torchvision. Trained artifacts are under `artifacts/`;
+images are under `data/`. Both are excluded from Git and are not included in a
+fresh clone. Complete the reproduction steps below before launching that clone.
 
 ```powershell
-cd E:\!!!Project\industrial-visual-inspection
+# From the project directory after acquiring data and training models:
 .\run.ps1
 # Open http://127.0.0.1:8765
 
@@ -55,6 +58,8 @@ cd E:\!!!Project\industrial-visual-inspection
 ## Reproduce from a fresh checkout
 
 ```powershell
+git clone https://github.com/Fikri645/industrial-visual-inspection.git
+cd industrial-visual-inspection
 py -3.11 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
