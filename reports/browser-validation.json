@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "tool": "Playwright CLI with real browser and running FastAPI application",
+  "base_url": "http://127.0.0.1:8765",
+  "desktop_viewport": [1440, 1050],
+  "mobile_viewport": [390, 844],
+  "checks": {
+    "real_sample_inspection": true,
+    "real_file_upload": true,
+    "category_and_model_selection": true,
+    "original_and_heatmap_render": true,
+    "brightness_control": true,
+    "review_resolution_with_operator_note": true,
+    "model_pass_manually_requested_for_review": true,
+    "persistent_history_after_server_restart": true,
+    "audit_export_download": true,
+    "benchmark_rows": 9,
+    "mobile_horizontal_page_overflow": false,
+    "console_errors": 0
+  },
+  "last_desktop_result": {
+    "category": "walnuts",
+    "method": "patchcore_hd",
+    "sample_label": "defect / regular",
+    "model_decision": "reject",
+    "displayed_score": 2.7883,
+    "displayed_latency_ms": 198.0
+  },
+  "screenshot": "reports/figures/station.png",
+  "note": "Manual browser functionality checks. Offline benchmark results, not this selected screenshot, measure detection quality. Unit tests and CPU model checks are separate. Docker and the remote CI workflow were not run."
+}

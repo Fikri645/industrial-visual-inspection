@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+data/
+artifacts/
+runtime/
+*.log
+code-utils.tar.gz
+samples-source.json
+dataset-card.md
+MVTecAD2_public_code_utils/
+.cache/
+.playwright-cli/
+output/playwright/
+output/validation/

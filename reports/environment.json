@@ -1,0 +1,21 @@
+{
+  "packages": {
+    "torch": "2.12.0+cu126",
+    "torchvision": "0.27.0+cu126",
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "Pillow": "11.3.0",
+    "fastapi": "0.136.3",
+    "uvicorn": "0.48.0",
+    "pytest": "9.0.3",
+    "httpx": "0.28.1",
+    "requests": "2.32.5",
+    "matplotlib": "3.10.9"
+  },
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "torch_cuda": "12.6",
+  "dataset_revision": "9a6d209dc83082a4ab0761c4792de957f56b053f",
+  "image_count": 1836,
+  "pixel_evaluation_resolution": 128
+}

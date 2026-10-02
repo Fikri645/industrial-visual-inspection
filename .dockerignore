@@ -1,0 +1,15 @@
+.git
+.venv
+.cache
+data
+artifacts
+runtime
+output
+*.log
+__pycache__
+.pytest_cache
+.playwright-cli
+MVTecAD2_public_code_utils
+code-utils.tar.gz
+samples-source.json
+dataset-card.md

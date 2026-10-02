@@ -1,0 +1,157 @@
+{
+  "status": "passed",
+  "real_cpu_model_cases": 18,
+  "real_upload": true,
+  "invalid_upload_rejected": true,
+  "unknown_category_rejected": true,
+  "category_example_mismatch_rejected": true,
+  "persistent_audit_export": true,
+  "model_pass_operator_override": true,
+  "inspection_results": [
+    {
+      "category": "can",
+      "method": "patchcore",
+      "label": 0,
+      "decision": "pass",
+      "score": 2.261178731918335,
+      "cold_or_warm_cpu_ms": 473.97900000214577
+    },
+    {
+      "category": "can",
+      "method": "patchcore",
+      "label": 1,
+      "decision": "pass",
+      "score": 2.4278221130371094,
+      "cold_or_warm_cpu_ms": 481.92000002018176
+    },
+    {
+      "category": "can",
+      "method": "patchcore_hd",
+      "label": 0,
+      "decision": "pass",
+      "score": 2.5971319675445557,
+      "cold_or_warm_cpu_ms": 2733.13340000459
+    },
+    {
+      "category": "can",
+      "method": "patchcore_hd",
+      "label": 1,
+      "decision": "review",
+      "score": 2.6968014240264893,
+      "cold_or_warm_cpu_ms": 2511.5428999997675
+    },
+    {
+      "category": "can",
+      "method": "autoencoder",
+      "label": 0,
+      "decision": "pass",
+      "score": 0.056473508477211,
+      "cold_or_warm_cpu_ms": 66.24899999587797
+    },
+    {
+      "category": "can",
+      "method": "autoencoder",
+      "label": 1,
+      "decision": "pass",
+      "score": 0.1042972207069397,
+      "cold_or_warm_cpu_ms": 43.98990000481717
+    },
+    {
+      "category": "fabric",
+      "method": "patchcore",
+      "label": 0,
+      "decision": "pass",
+      "score": 2.515935182571411,
+      "cold_or_warm_cpu_ms": 468.82650000043213
+    },
+    {
+      "category": "fabric",
+      "method": "patchcore",
+      "label": 1,
+      "decision": "reject",
+      "score": 2.7637343406677246,
+      "cold_or_warm_cpu_ms": 442.03720000223257
+    },
+    {
+      "category": "fabric",
+      "method": "patchcore_hd",
+      "label": 0,
+      "decision": "pass",
+      "score": 2.533637762069702,
+      "cold_or_warm_cpu_ms": 2481.7481999925803
+    },
+    {
+      "category": "fabric",
+      "method": "patchcore_hd",
+      "label": 1,
+      "decision": "reject",
+      "score": 2.9737398624420166,
+      "cold_or_warm_cpu_ms": 2399.969799997052
+    },
+    {
+      "category": "fabric",
+      "method": "autoencoder",
+      "label": 0,
+      "decision": "pass",
+      "score": 0.08371726423501968,
+      "cold_or_warm_cpu_ms": 61.85570001252927
+    },
+    {
+      "category": "fabric",
+      "method": "autoencoder",
+      "label": 1,
+      "decision": "pass",
+      "score": 0.06396142393350601,
+      "cold_or_warm_cpu_ms": 55.65309998928569
+    },
+    {
+      "category": "walnuts",
+      "method": "patchcore",
+      "label": 0,
+      "decision": "pass",
+      "score": 2.549278974533081,
+      "cold_or_warm_cpu_ms": 440.25949999922886
+    },
+    {
+      "category": "walnuts",
+      "method": "patchcore",
+      "label": 1,
+      "decision": "pass",
+      "score": 2.542445182800293,
+      "cold_or_warm_cpu_ms": 439.38200001139194
+    },
+    {
+      "category": "walnuts",
+      "method": "patchcore_hd",
+      "label": 0,
+      "decision": "pass",
+      "score": 2.5736331939697266,
+      "cold_or_warm_cpu_ms": 2300.6355999968946
+    },
+    {
+      "category": "walnuts",
+      "method": "patchcore_hd",
+      "label": 1,
+      "decision": "reject",
+      "score": 2.867628812789917,
+      "cold_or_warm_cpu_ms": 2387.3469999816734
+    },
+    {
+      "category": "walnuts",
+      "method": "autoencoder",
+      "label": 0,
+      "decision": "review",
+      "score": 0.06533326953649521,
+      "cold_or_warm_cpu_ms": 57.88039998151362
+    },
+    {
+      "category": "walnuts",
+      "method": "autoencoder",
+      "label": 1,
+      "decision": "review",
+      "score": 0.06704332679510117,
+      "cold_or_warm_cpu_ms": 52.51670000143349
+    }
+  ],
+  "note": "QA uses its own SQLite store; no mock detector. These are functionality checks, not accuracy estimates."
+}

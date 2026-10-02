@@ -1,0 +1,80 @@
+[
+  {
+    "case": "Missed defect",
+    "path": "can/test_public/bad/007_regular-2.png",
+    "category": "can",
+    "label": "1",
+    "illumination": "regular",
+    "defect_area": "4.2002688172043014e-05",
+    "method": "patchcore_hd",
+    "brightness": "1.0",
+    "score": "2.1078622341156006",
+    "latency_ms": "195.33819999196567",
+    "decision": "pass"
+  },
+  {
+    "case": "Normal falsely flagged",
+    "path": "can/test_public/good/008_shift_2-2.png",
+    "category": "can",
+    "label": "0",
+    "illumination": "shift_2",
+    "defect_area": "0.0",
+    "method": "patchcore_hd",
+    "brightness": "1.0",
+    "score": "4.216985702514648",
+    "latency_ms": "169.06790001667105",
+    "decision": "reject"
+  },
+  {
+    "case": "Missed defect",
+    "path": "fabric/test_public/bad/010_underexposed-8.png",
+    "category": "fabric",
+    "label": "1",
+    "illumination": "underexposed",
+    "defect_area": "8.995704401552288e-05",
+    "method": "patchcore_hd",
+    "brightness": "1.0",
+    "score": "2.4672207832336426",
+    "latency_ms": "218.28119998099282",
+    "decision": "pass"
+  },
+  {
+    "case": "Normal falsely flagged",
+    "path": "fabric/test_public/good/009_shift_2-10.png",
+    "category": "fabric",
+    "label": "0",
+    "illumination": "shift_2",
+    "defect_area": "0.0",
+    "method": "patchcore_hd",
+    "brightness": "1.0",
+    "score": "2.987814426422119",
+    "latency_ms": "144.52229999005795",
+    "decision": "reject"
+  },
+  {
+    "case": "Missed defect",
+    "path": "walnuts/test_public/bad/005_shift_3-8.png",
+    "category": "walnuts",
+    "label": "1",
+    "illumination": "shift_3",
+    "defect_area": "0.0003931382123161765",
+    "method": "patchcore_hd",
+    "brightness": "1.0",
+    "score": "2.3889591693878174",
+    "latency_ms": "144.3509999953676",
+    "decision": "pass"
+  },
+  {
+    "case": "Normal falsely flagged",
+    "path": "walnuts/test_public/good/002_shift_1-12.png",
+    "category": "walnuts",
+    "label": "0",
+    "illumination": "shift_1",
+    "defect_area": "0.0",
+    "method": "patchcore_hd",
+    "brightness": "1.0",
+    "score": "2.8537204265594482",
+    "latency_ms": "189.52049998915754",
+    "decision": "reject"
+  }
+]
